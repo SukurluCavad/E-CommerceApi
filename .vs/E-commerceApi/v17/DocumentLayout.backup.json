@@ -1,0 +1,287 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\dto\\orderdto\\createorderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:dto\\orderdto\\createorderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\dto\\orderdto\\createorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:dto\\orderdto\\createorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\migrations\\20250831195515_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:migrations\\20250831195515_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\dto\\cartdto\\resultcartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:dto\\cartdto\\resultcartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\dto\\cartdto\\resultcartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:dto\\cartdto\\resultcartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\dto\\cartdto\\createcartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:dto\\cartdto\\createcartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\dto\\cartdto\\updatecartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:dto\\cartdto\\updatecartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|c:\\users\\javad\\source\\repos\\e-commerceapi\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7A0698-F058-40E1-9738-4B5FBF933F90}|E-commerceApi.csproj|solutionrelative:models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T20:08:23.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateOrderItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\DTO\\OrderDto\\CreateOrderItemDto.cs",
+              "RelativeDocumentMoniker": "DTO\\OrderDto\\CreateOrderItemDto.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\DTO\\OrderDto\\CreateOrderItemDto.cs",
+              "RelativeToolTip": "DTO\\OrderDto\\CreateOrderItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T20:08:20.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateOrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\DTO\\OrderDto\\CreateOrderDto.cs",
+              "RelativeDocumentMoniker": "DTO\\OrderDto\\CreateOrderDto.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\DTO\\OrderDto\\CreateOrderDto.cs",
+              "RelativeToolTip": "DTO\\OrderDto\\CreateOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T20:06:32.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-31T19:55:35.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250831195515_init.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Migrations\\20250831195515_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250831195515_init.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Migrations\\20250831195515_init.cs",
+              "RelativeToolTip": "Migrations\\20250831195515_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:55:15.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwC0AAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:46:21.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:46:06.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAUwFUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:44:35.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Controllers\\CartController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwC4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:30:56.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Models\\Cart.cs",
+              "RelativeToolTip": "Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:30:44.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\Models\\CartItem.cs",
+              "RelativeToolTip": "Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:29:54.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ResultCartItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\DTO\\CartDto\\ResultCartItemDto.cs",
+              "RelativeDocumentMoniker": "DTO\\CartDto\\ResultCartItemDto.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\DTO\\CartDto\\ResultCartItemDto.cs",
+              "RelativeToolTip": "DTO\\CartDto\\ResultCartItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:29:48.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ResultCartDto.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\DTO\\CartDto\\ResultCartDto.cs",
+              "RelativeDocumentMoniker": "DTO\\CartDto\\ResultCartDto.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\DTO\\CartDto\\ResultCartDto.cs",
+              "RelativeToolTip": "DTO\\CartDto\\ResultCartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:27:29.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UpdateCartDto.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\DTO\\CartDto\\UpdateCartDto.cs",
+              "RelativeDocumentMoniker": "DTO\\CartDto\\UpdateCartDto.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\DTO\\CartDto\\UpdateCartDto.cs",
+              "RelativeToolTip": "DTO\\CartDto\\UpdateCartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:27:13.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateCartDto.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\DTO\\CartDto\\CreateCartDto.cs",
+              "RelativeDocumentMoniker": "DTO\\CartDto\\CreateCartDto.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\E-commerceApi\\DTO\\CartDto\\CreateCartDto.cs",
+              "RelativeToolTip": "DTO\\CartDto\\CreateCartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T19:27:01.499Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
